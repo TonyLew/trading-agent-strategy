@@ -1,0 +1,15 @@
+# Operational-layer safety net.
+# This repo is the STRATEGIC layer only (skills + distilled rules).
+# Nothing below should ever land here -- if it does, something leaked
+# from the operational layer by accident.
+*.env
+.env*
+**/auth.json
+**/config.yaml
+**/*.key
+**/*.pem
+**/strategy_ledgers/
+**/unified_trade_log.csv
+**/*backtest*.csv
+**/state.db*
+**/*.lock

@@ -1,0 +1,12 @@
+{
+  "_meta": {
+    "description": "Per-politician conviction weight multiplier used by alpha-congress. Lookup is by exact 'FirstName LastName' as reported by QuiverQuant. Any politician not present here uses the default weight.",
+    "default_weight": 1.0,
+    "min_weight": 0.5,
+    "max_weight": 1.3,
+    "update_rule": "post-mortem skill adjusts weight only after >=3 closed trades for that politician: win rate >60% and positive expectancy -> +0.05 (capped 1.30); win rate <35% or negative expectancy -> -0.10 (floored 0.50).",
+    "initialized": "2026-11-27",
+    "initialized_by": "Bond"
+  },
+  "weights": {}
+}
